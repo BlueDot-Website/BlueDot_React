@@ -3,6 +3,19 @@ import LegalLayout from '../components/LegalLayout'
 import type { LegalSection } from '../components/LegalLayout'
 import { LEGAL } from '../utils/legal'
 
+const providers = [
+  { name: 'Supabase', purpose: 'Sign-in with OTP', data: 'Mobile number, login sessions' },
+  { name: 'Indi.biz (SMS gateway)', purpose: 'Sending OTP and donation SMS', data: 'Mobile number, message text' },
+  { name: 'Google Cloud (Mumbai region)', purpose: 'Hosting our servers and database', data: 'All app data we hold' },
+  { name: 'Google Firebase', purpose: 'Push notifications and crash reports', data: 'Push token, device and crash details' },
+  { name: 'Cashfree Payments', purpose: 'Processing donations and verifying PAN', data: 'Name, mobile, email, amount, PAN' },
+  { name: 'Google Gemini / Vertex AI and Pl@ntNet', purpose: 'Identifying tree species from photos', data: 'Tree photos only' },
+  { name: 'Bunny.net', purpose: 'Storing and delivering photos', data: 'Uploaded photos' },
+  { name: 'Zoho', purpose: 'Sending emails such as receipts', data: 'Name, email address, email content' },
+  { name: 'OpenStreetMap', purpose: 'Map tiles in the app', data: 'Your device’s IP address, when the map loads' },
+  { name: 'Tally', purpose: 'Website contact form', data: 'Details you enter in the form' },
+]
+
 const sections: LegalSection[] = [
   {
     id: 'who-we-are',
@@ -121,29 +134,34 @@ const sections: LegalSection[] = [
           We do <strong>not sell</strong> your personal data, and we do not share it for advertising. We share it only
           with the service providers below, and only what each one needs to do its job for us:
         </p>
-        <div className="overflow-x-auto">
-          <table>
-            <thead>
-              <tr>
-                <th>Provider</th>
-                <th>Purpose</th>
-                <th>Data involved</th>
+        {/* Table on tablet/desktop, stacked cards on phones */}
+        <table className="legal-table">
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>Purpose</th>
+              <th>Data involved</th>
+            </tr>
+          </thead>
+          <tbody>
+            {providers.map((p) => (
+              <tr key={p.name}>
+                <td>{p.name}</td>
+                <td>{p.purpose}</td>
+                <td>{p.data}</td>
               </tr>
-            </thead>
-            <tbody>
-              <tr><td>Supabase</td><td>Sign-in with OTP</td><td>Mobile number, login sessions</td></tr>
-              <tr><td>Indi.biz (SMS gateway)</td><td>Sending OTP and donation SMS</td><td>Mobile number, message text</td></tr>
-              <tr><td>Google Cloud (Mumbai region)</td><td>Hosting our servers and database</td><td>All app data we hold</td></tr>
-              <tr><td>Google Firebase</td><td>Push notifications and crash reports</td><td>Push token, device and crash details</td></tr>
-              <tr><td>Cashfree Payments</td><td>Processing donations and verifying PAN</td><td>Name, mobile, email, amount, PAN</td></tr>
-              <tr><td>Google Gemini / Vertex AI and Pl@ntNet</td><td>Identifying tree species from photos</td><td>Tree photos only</td></tr>
-              <tr><td>Bunny.net</td><td>Storing and delivering photos</td><td>Uploaded photos</td></tr>
-              <tr><td>Zoho</td><td>Sending emails such as receipts</td><td>Name, email address, email content</td></tr>
-              <tr><td>OpenStreetMap</td><td>Map tiles in the app</td><td>Your device’s IP address, when the map loads</td></tr>
-              <tr><td>Tally</td><td>Website contact form</td><td>Details you enter in the form</td></tr>
-            </tbody>
-          </table>
-        </div>
+            ))}
+          </tbody>
+        </table>
+        <ul className="legal-cards">
+          {providers.map((p) => (
+            <li key={p.name}>
+              <strong>{p.name}</strong>
+              <span><em>Purpose:</em> {p.purpose}</span>
+              <span><em>Data:</em> {p.data}</span>
+            </li>
+          ))}
+        </ul>
         <p>
           We may also disclose data when the law requires it: to tax authorities for donation reporting, or in response
           to a valid order from a court or government authority.
