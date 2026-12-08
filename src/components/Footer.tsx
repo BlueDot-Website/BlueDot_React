@@ -95,11 +95,11 @@ export default function Footer() {
               <p className="mt-1">Legal Entity: One Blu Foundation</p>
             </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <Link to="/contact" className="text-white/70 hover:text-[rgb(238,185,42)] text-sm transition">
+              <Link to="/privacy-policy" className="text-white/70 hover:text-[rgb(238,185,42)] text-sm transition">
                 Privacy Policy
               </Link>
-              <Link to="/contact" className="text-white/70 hover:text-[rgb(238,185,42)] text-sm transition">
-                Terms of Service
+              <Link to="/terms" className="text-white/70 hover:text-[rgb(238,185,42)] text-sm transition">
+                Terms &amp; Conditions
               </Link>
             </div>
           </div>

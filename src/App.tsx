@@ -4,6 +4,8 @@ import About from './pages/About'
 import Contact from './pages/Contact'
 import Projects from './pages/Projects'
 import Services from './pages/Services'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import Terms from './pages/Terms'
 
 // Project detail pages
 
@@ -35,6 +37,9 @@ function App() {
         <Route path="/services/lake-conservation" element={<LakeConservation />} />
         <Route path="/services/native-afforestation" element={<NativeAfforestation />} />
         <Route path="/services/wildlife-conservation" element={<WildlifeConservation />} />
+
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms" element={<Terms />} />
       </Routes>
       <FloatingContactButton />
     </>

@@ -120,3 +120,71 @@ img {
     scroll-behavior: auto !important;
   }
 }
+/* Legal pages (Privacy Policy, Terms, Delete Account) */
+.legal-content h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-top: 1.5rem;
+}
+
+.legal-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.legal-content li + li {
+  margin-top: 0.4rem;
+}
+
+.legal-content strong {
+  color: var(--text-primary);
+}
+
+.legal-content a:not(.legal-btn) {
+  color: #3551B4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .legal-content a:not(.legal-btn) {
+  color: #e8bb49;
+}
+
+.legal-content code {
+  font-size: 0.9em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.3rem;
+  background: rgba(53, 81, 180, 0.08);
+}
+
+.legal-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.legal-content th,
+.legal-content td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid rgba(94, 107, 100, 0.25);
+}
+
+.legal-content th {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Global h1-h6 { margin: 0 } outranks Tailwind margin utilities, so set heading spacing here */
+.legal-hero h1 {
+  margin-bottom: 1.25rem;
+}
+
+.legal-content h2 {
+  margin-bottom: 1rem;
+}
+
+.legal-content nav h2 {
+  margin-bottom: 0.75rem;
+}
