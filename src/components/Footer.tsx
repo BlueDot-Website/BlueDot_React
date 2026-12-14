@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import RollingText from './ui/RollingText'
+import { LEGAL } from '../utils/legal'
 
 export default function Footer() {
   return (
@@ -91,8 +92,9 @@ export default function Footer() {
         <div className="border-t border-white/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-white/70 text-sm text-center md:text-left">
-              <p>&copy; {new Date().getFullYear()} BlueDot Foundation. All rights reserved.</p>
-              <p className="mt-1">Legal Entity: One Blu Foundation</p>
+              <p className="text-white text-base font-semibold">{LEGAL.registeredName}</p>
+              <p className="mt-1">BlueDot Foundation is the public name of {LEGAL.registeredName}.</p>
+              <p className="mt-1">&copy; {new Date().getFullYear()} {LEGAL.registeredName}. All rights reserved.</p>
             </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link to="/privacy-policy" className="text-white/70 hover:text-[rgb(238,185,42)] text-sm transition">

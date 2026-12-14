@@ -133,9 +133,9 @@ export default function Contact() {
                 whileInView={{ y: 0, opacity: 1, filter: "blur(0px)" }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1], delay: 0.25 }}
-                className="text-sm text-forest-light/70 mb-12"
+                className="text-lg text-forest mb-12"
               >
-                Legal Entity: One Blu Foundation
+                Registered name: <strong>ONE BLU FOUNDATION</strong>
               </motion.p>
               <motion.p
                 initial={{ y: 20, opacity: 0, filter: "blur(10px)" }}
