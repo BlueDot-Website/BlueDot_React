@@ -6,7 +6,7 @@ export const LEGAL = {
   entity: 'One Blu Foundation',
   /** Exactly as registered; payment-gateway checks look for this spelling on the site. */
   registeredName: 'ONE BLU FOUNDATION',
-  appName: 'One Blue',
+  appName: 'Bluedot',
   androidPackage: 'ngo.bluedot.oneblue',
   website: 'bluedot.ngo',
   effectiveDate: '8 December 2026',
